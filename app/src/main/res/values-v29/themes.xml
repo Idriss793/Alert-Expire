@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.AlertExpire" parent="Theme.AppCompat.Light.DarkActionBar">
+
+        <!-- Désactive les couleurs dynamiques -->
+        <item name="android:forceDarkAllowed">false</item>
+
+        <!-- Couleur personnalisée de la status bar -->
+        <item name="android:statusBarColor">@color/white</item>
+
+        <!-- Icônes blanches -->
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

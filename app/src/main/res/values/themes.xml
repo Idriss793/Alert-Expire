@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AlertExpire" parent="Theme.AppCompat.Light.NoActionBar">
+
+
+
+        <!-- Couleur personnalisée de la status bar -->
+        <item name="android:statusBarColor">@color/white</item>
+
+        <!-- Icônes blanches -->
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.AlertExpire" parent="Base.Theme.AlertExpire" />
+</resources>

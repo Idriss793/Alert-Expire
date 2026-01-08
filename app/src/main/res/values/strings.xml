@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">AlertExpire</string>
+    <string name="recherche">Recherche</string>
+    <string name="name">Name</string>
+    <string name="nom_de_l_article">nom de l\'article</string>
+    <string name="_04_12_2026">04-12-2026</string>
+    <string name="enregistrer">Enregistrer</string>
+    <string name="date_d_expiration">Date d\'expiration</string>
+    <string name="Nom_de_l_article">Nom de l’article</string>
+    <string name="ajouter_un_article">Ajouter un article</string>
+    <string name="image_article">Image article</string>
+    <string-array name="Categories">
+        <item>Cosmétique</item>
+        <item>Divers</item>
+    </string-array>
+
+    <string-array name="Mois">
+        <item>Janvier</item>
+        <item>Février</item>
+        <item>Mars</item>
+        <item>Avril</item>
+        <item>Mai</item>
+        <item>Juin</item>
+        <item>Juillet</item>
+        <item>Août</item>
+        <item>Septembre</item>
+        <item>Octobre</item>
+        <item>Novembre</item>
+        <item>Décembre</item>
+    </string-array>
+
+    <string-array name="Types">
+        <item>Savon</item>
+        <item>Lait</item>
+        <item>Lait en pot</item>
+        <item>Tube</item>
+        <item>Lotion</item>
+        <item>Parfum</item>
+        <item>Déo</item>
+        <item>Autre</item>
+    </string-array>
+</resources>
